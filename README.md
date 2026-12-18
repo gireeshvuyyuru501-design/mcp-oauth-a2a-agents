@@ -73,3 +73,5 @@ tests/           test_tokens test_auth_server test_mesh
 docs/            SCREENSHOTS.md, screenshots/
 .github/workflows/ci.yml
 ```
+
+License: MIT
