@@ -1,0 +1,10 @@
+.env
+audit/
+*.jsonl
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+
+# Local run logs (may contain account ids or ARNs): keep them out of git
+docs/run-logs/

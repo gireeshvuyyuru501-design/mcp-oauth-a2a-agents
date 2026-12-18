@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: agentmesh
+Version: 0.1.0
+Summary: OAuth-protected MCP server and A2A agents (orchestrator to Ticket Agent) with scoped tokens and a hash-chained audit trail
+Requires-Python: >=3.11

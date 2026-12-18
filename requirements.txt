@@ -1,0 +1,14 @@
+# Versions this project was built and tested against (Python 3.13). The mcp and a2a-sdk APIs
+# changed a lot between majors, so keep these ranges.
+mcp>=2.3,<3
+a2a-sdk>=1.4,<2
+httpx>=0.28
+httpx2>=2.13
+fastapi>=0.115
+starlette>=0.40
+uvicorn>=0.30
+PyJWT[crypto]>=2.9
+cryptography>=43
+langgraph>=1.0
+langchain-core>=1.0
+pytest>=8
